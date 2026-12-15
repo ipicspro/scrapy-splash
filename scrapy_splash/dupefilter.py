@@ -12,7 +12,8 @@ from warnings import warn
 from scrapy.dupefilters import RFPDupeFilter
 
 from scrapy.utils.python import to_bytes
-from scrapy.utils.url import canonicalize_url
+# from scrapy.utils.url import canonicalize_url
+from w3lib.url import canonicalize_url
 from scrapy.utils.request import RequestFingerprinterProtocol
 
 from .utils import dict_hash

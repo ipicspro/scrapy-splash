@@ -3,7 +3,8 @@ from __future__ import absolute_import
 import copy
 import scrapy
 from scrapy.http import FormRequest
-from scrapy.utils.url import canonicalize_url
+# from scrapy.utils.url import canonicalize_url
+from w3lib.url import canonicalize_url
 
 from scrapy_splash import SlotPolicy
 from scrapy_splash.utils import to_unicode, dict_hash
